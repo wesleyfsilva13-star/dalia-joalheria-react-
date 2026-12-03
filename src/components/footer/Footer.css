@@ -1,0 +1,27 @@
+footer {
+    background-color: var(--creme);
+    display: flex;
+    justify-content: center;
+    font-family: var(--fontehanken);
+    background-color: var(--creme);
+
+}
+
+
+.footer_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1300px;
+    width: 95%;
+}
+
+
+
+.footer_nav a {
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    padding: 0 20px 0 0;
+}
+

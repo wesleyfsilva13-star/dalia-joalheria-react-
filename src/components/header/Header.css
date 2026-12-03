@@ -1,0 +1,74 @@
+
+header {
+    height: 135px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: var(--creme);
+}
+
+.header_container {
+    max-width: 1300px;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo {
+    width: auto;
+    height: 135px;
+}
+
+
+
+.box_busca {
+    position: relative;
+}
+
+
+.box_busca svg {
+    width: 20px;
+    position: absolute;
+    fill: #747878;
+    /* funciona como um color, porem dando o preenchimento para imagens svg */
+}
+
+
+.box_busca input {
+    padding-left: 25px;
+    padding-bottom: 5px;
+    background-color: transparent;
+    border: none;
+    border-bottom: solid 1px #747878;
+    font-size: 20px;
+    font-family: var(--fontehanken);
+}
+
+.box_busca input:focus {
+    outline: none;
+    /* tira o contorno que o navegador coloca no input */
+}
+
+
+.header_txt2 {
+    display: flex;
+    gap: 10px;
+}
+
+
+
+.header_txt2 img {
+    width: 60px;
+    height: auto;
+}
+
+.header_txt2 button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    font: inherit;
+}
+

@@ -1,0 +1,147 @@
+
+.banner {
+    position: relative;
+    max-width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 0;
+}
+
+
+.banner img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+}
+
+
+.texto_banner {
+    position: absolute;
+    top: 10%;
+    left: 5%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.texto_banner h1 {
+    font-size: 64px;
+    font-family: var(--fontecormorant);
+}
+
+.destaque {
+    color: var(--dourado);
+}
+
+.texto_banner p {
+    font-size: 28px;
+    font-family: var(--fontehanken);
+    font-weight: 400;
+    color: var(--azul);
+}
+
+.texto_banner .botao_colecao {
+    text-decoration: none;
+    text-align: center;
+    padding: 18px 28px;
+    background-color: var(--azul);
+    color: white;
+    border-radius: 20px;
+    font-family: var(--fontehanken);
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 40px;
+}
+
+
+
+
+
+
+/* -----------------------novidades--------------- */
+
+.novidades {
+    min-height: 100px;
+}
+
+.container_txtnovidades {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.container_txtnovidades h2 {
+    font-weight: 700;
+    font-family: var(--fonteplafair);
+    font-size: 82px;
+}
+
+.container_txtnovidades span {
+    font-size: 48px;
+    font-weight: 300;
+    color: var(--azul);
+}
+
+
+.container_txtnovidades hr {
+    width: 480px;
+    background-color: var(--dourado);
+    height: 2px;
+    border: none;
+}
+
+
+
+
+/* -------------------produtos------------------ */
+
+.container_produtos {
+    display: flex;
+    margin: 80px auto 0;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 1920px;
+    min-height: 500px;
+}
+
+
+.produtos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.produtos h3 {
+    font-size: 28px;
+}
+
+
+.produtos img {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    border-radius: 20px;
+}
+
+.produtos a:hover {
+    opacity: 0.85;
+}
+
+.preco_antigo {
+  text-decoration: line-through;
+  text-decoration-color: grey;     
+  text-decoration-thickness: 2px;
+  /* grossura da linha */
+  color: #888;
+  font-size: 0.9em;
+}
+.preco_novo {
+  color: #000000;
+  font-weight: bold;
+    font-size: 24px;
+}
