@@ -1,0 +1,29 @@
+.produto {
+    width: 280px;
+}
+
+.produto img {
+    width: 100%;
+    border-radius: 20px
+}
+
+.produto h3 {
+    font-family: var(--fontehanken);
+    font-size: 20px;
+    color: var(--azul);
+}
+
+
+.produto hr {
+    border: none;
+    margin: 10px 0;
+    width: 30px;
+    height: 2px;
+    background-color: var(--dourado);
+}
+
+.produto p {
+    font-family: var(--fontehanken);
+    color: var(--cinza);
+    margin-bottom: 40px;
+}

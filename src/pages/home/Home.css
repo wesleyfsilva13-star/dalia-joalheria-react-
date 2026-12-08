@@ -145,3 +145,201 @@
   font-weight: bold;
     font-size: 24px;
 }
+
+
+
+
+@media screen and (max-width: 1540px) {
+
+    .logo {
+        height: 140px;
+    }
+
+    .box_busca input {
+        max-width: 180px;
+        width: 100%;
+    }
+
+    .header_container {
+        width: 90%;
+    }
+
+    .header_txt2 {
+        align-items: center;
+    }
+
+    .header_txt2 img {
+        width: 60px;
+    }
+
+
+    /* -------------------banner---------------- */
+
+    .texto_banner {
+        gap: 15px;
+    }
+
+    .texto_banner h1 {
+        font-size: 40px;
+    }
+
+    .texto_banner p {
+        font-size: 22px;
+    }
+
+    .texto_banner .botao_colecao {
+        font-size: 18px;
+    }
+
+    .banner img {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    .sessoes {
+        margin-left: 20px;
+        margin-bottom: 40px;
+    }
+
+
+    /* ---------------------section novidades-------------------- */
+
+    .container_produtos {
+        display: grid;
+        grid-template-columns: repeat(3, 5fr);
+        gap: 20px;
+    }
+
+
+    .produtos {
+        width: auto;
+    }
+
+
+    .produtos img {
+        width: 240px;
+    }
+
+
+    
+
+    /* -----------------footer----------------- */
+
+    .footer_container {
+        max-width: 500px;
+        width: 100%;
+    }
+
+    .footer_nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+
+
+@media screen and (max-width: 885px) {
+    .logo {
+        height: 120px;
+    }
+
+    .header_txt2 img {
+        width: 50px;
+    }
+
+    
+    .texto_banner{
+        top: 0;
+        gap: 5px;
+    }
+
+
+    .texto_banner p {
+        font-size: 16px;
+    }
+
+    .texto_banner .botao_colecao {
+        font-size: 16px;
+        padding: 12px 16px;
+        margin-top: 10px;
+    }
+
+    .container_txtnovidades h2 {
+        font-size: 60px;
+    }
+
+    .container_txtnovidades span {
+        font-size: 42px;
+    }
+
+
+  
+    .produtos img {
+        width: 150px;
+        display: block;
+    }
+
+    .produtos h3 {
+        font-size: 20px;
+    }
+
+    .produtos span {
+        font-size: 16px;
+    }
+
+
+
+}
+
+@media screen and (max-width: 665px){
+
+    .texto_banner{
+        top: 10px;
+        width: 65%;
+    }
+
+
+    .texto_banner h1{
+        font-size: 28px;
+    }
+
+    .texto_banner p{
+        font-size: 10px;
+    }
+
+    .texto_banner .botao_colecao{
+        font-size: 12px;
+        padding: 8px 10px;
+        margin-top: 0;
+
+    }
+
+    .container_txtnovidades h2{
+        font-size: 42px;
+    }
+
+    .container_txtnovidades span{
+        font-size: 26px;
+    }
+
+    .container_txtnovidades hr{
+        width: 250px;
+    }
+
+
+    .container_produtos{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container_produtos img{
+       width: 250px;
+    }
+}
+
+
+    
